@@ -1,8 +1,8 @@
 # Boost make.fun's newest posts on X
 
 [![make.fun](https://make.fun/badge/boost-x-daily-20261225-2000.svg)](https://make.fun/bounty/boost-x-daily-20261225-2000)
-[![rank](https://make.fun/badge/boost-x-daily-20261225-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261225-2000)
-[![reward](https://make.fun/badge/boost-x-daily-20261225-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261225-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261225-2000/qinlei520tyh-cell/boost-x-makefun/rank.svg)](https://make.fun/bounty/boost-x-daily-20261225-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261225-2000/qinlei520tyh-cell/boost-x-makefun/reward.svg)](https://make.fun/bounty/boost-x-daily-20261225-2000)
 
 Entry for the make.fun bounty
 [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261225-2000).
